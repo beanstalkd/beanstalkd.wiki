@@ -10,9 +10,9 @@ Also see "About This Blog: Beanstalk Messaging Queue":http://nubyonrails.com/art
 
 * *Are the jobs persistent? What happens if the power goes out?*
 
-Currently beanstalkd is an in-memory-only queue; there's no persistence. We started out this way for simplicity and speed, and we wanted to get a useful tool out the door as soon as possible.
+Currently beanstalkd is an in-memory-only queue; there's no persistence. We started out this way for simplicity and speed -- we wanted to get a useful tool out the door as soon as possible.
 
-Persistence is next on the to-do list. It'll be implemented right after beanstalkd 1.0 is ready.
+Persistence is next on the to-do list. It'll be implemented right after beanstalkd 1.0 is ready. See the [[Roadmap]] for more.
 
 * *Does beanstalk inherently support distributed servers?*
 
@@ -20,7 +20,11 @@ Yes, although this is handled by the clients, just as with memcached. The beanst
 
 * *Does the protocol help implement blocking, or is that the domain of the client libraries? In other words, do the client libraries themselves still have to poll?*
 
-Yes, there is a blocking "reserve" command in the beanstalk protocol. A client can simply try to read the response -- this will block until a job is available and reserved for the client.
+There is a blocking "reserve" command in the beanstalk protocol. A client can simply try to read the response -- this will block until a job is available and reserved for the client. Clients don't have to poll.
+
+* *What if I want to poll? Is there a reserve command with a timeout?*
+
+Not yet, but there will be soon. See the [[Roadmap]] for more.
 
 * *What are tubes and how do they work?*
 
