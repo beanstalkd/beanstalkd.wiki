@@ -1,4 +1,4 @@
-"About":http://xph.us/software/beanstalkd/ &middot; "News":http://xph.us/software/beanstalkd/news.html &middot; "Download":http://xph.us/software/beanstalkd/download.html &middot; "Client libraries":http://xph.us/software/beanstalkd/client.html &middot; "Mailing list":http://groups.google.com/group/beanstalk-talk
+"About":http://xph.us/software/beanstalkd/ · "News":http://xph.us/software/beanstalkd/news.html · "Download":http://xph.us/software/beanstalkd/download.html · [[Client libraries]] · "Mailing list":http://xph.us/software/beanstalkd/list.html
 
 h1. Frequently Asked Questions for beanstalkd
 
