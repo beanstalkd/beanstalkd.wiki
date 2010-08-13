@@ -32,6 +32,16 @@ Tubes are job queues.
 
 A common use case of tubes would be to have completely different sets of producers and consumers running through a single beanstalk instance such that a given consumer will not know what to do with jobs produced by a some of the producers.  Producer1 can enqueue jobs into Tube1 and Consumer1 can pick up the jobs from there completely independently of what Producer2 and Consumer 2 are doing with Tube2, for example.
 
+h2. How does TTR work?
+
+TTR only applies to a job at the moment it becomes reserved. At that event, a timer (called "time-left" in the job stats) starts counting down from the job's TTR.
+
+ * If the timer reaches zero, the job gets put back in the ready queue.
+ * If the job is buried, deleted, or released before the timer runs out, the timer ceases to exist.
+ * If the job is "touch"ed before the timer reaches zero, the timer starts over counting down from TTR.
+
+(The job stats of a job that isn't reserved still contain a "time-left" entry, but its value is meaningless.)
+
 h2. What does DEADLINE_SOON mean?
 
 DEADLINE_SOON is a response to a reserve command indicating that you have a job reserved whose deadline is real soon (current safety margin is approximately 1 second).
