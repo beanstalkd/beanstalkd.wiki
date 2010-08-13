@@ -36,6 +36,10 @@ If you bury a job, the server will leave it alone until you kick the job. The jo
 
 For example, this is useful in preventing the server from re-entering a timed-out task into the queue when large and unpredicatble run-times are involved. If a client reserves a job, then first buries it, then does its business logic work, then gets stuck in deadlock, the job will remain buried indefinitely, available for inspection by a human -- it will not get rerun by another worker.
 
+h2. Is there any web administration interface? 
+
+Yes. "django-jack":http://github.com/andreisavu/django-jack, minimal but good enough for small tasks. 
+
 h2. How does TTR work?
 
 TTR only applies to a job at the moment it becomes reserved. At that event, a timer (called "time-left" in the job stats) starts counting down from the job's TTR.
