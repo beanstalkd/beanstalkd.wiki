@@ -32,4 +32,8 @@ h2. What are tubes and how do they work?
 
 h2. What does DEADLINE_SOON mean?
 
-[Answer here]
+DEADLINE_SOON is a response to a reserve command indicating that you have a job reserved whose deadline is real soon (current safety margin is approximately 1 second).
+
+If you are frequently receiving DEADLINE_SOON errors on reserve, you should probably consider increasing the TTR on your jobs as it generally indicates you aren't completing them in time.  It may also be that you are failing to delete tasks when you have completed them.
+
+For more information see "the mailing list discussion":http://groups.google.com/group/beanstalk-talk/browse_thread/thread/232d0cac5bebe30f
