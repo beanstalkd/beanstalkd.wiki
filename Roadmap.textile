@@ -1,5 +1,17 @@
-# named jobs
-# persistence
-# watch-all command
-# set command
-# HRRN scheduling
+h4. Version 1.3
+
+Bugfix release.
+
+h4. Version 1.4
+
+Persistence.
+
+h4. Version 1.5
+
+Named jobs.
+
+h4. Later
+
+* watch-all command
+* set command
+* HRRN scheduling
