@@ -28,7 +28,9 @@ Not yet, but there will be soon. See the [[Roadmap]] for more.
 
 h2. What are tubes and how do they work?
 
-[Answer here]
+Tubes are job queues.
+
+A common use case of tubes would be to have completely different sets of producers and consumers running through a single beanstalk instance such that a given consumer will not know what to do with jobs produced by a some of the producers.  Producer1 can enqueue jobs into Tube1 and Consumer1 can pick up the jobs from there completely independently of what Producer2 and Consumer 2 are doing with Tube2, for example.
 
 h2. What does DEADLINE_SOON mean?
 
