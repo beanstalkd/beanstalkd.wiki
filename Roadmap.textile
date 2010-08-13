@@ -1,0 +1,7 @@
+# release version 1.0
+# persistence
+# reserve command with timeout
+# watch-all command
+# set command
+# HRRN scheduling
+# job hashtable (eliminating a bunch of O(n) searches)
