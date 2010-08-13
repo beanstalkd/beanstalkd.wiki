@@ -32,6 +32,12 @@ Tubes are job queues.
 
 A common use case of tubes would be to have completely different sets of producers and consumers running through a single beanstalk instance such that a given consumer will not know what to do with jobs produced by a some of the producers.  Producer1 can enqueue jobs into Tube1 and Consumer1 can pick up the jobs from there completely independently of what Producer2 and Consumer 2 are doing with Tube2, for example.
 
+h2. What is the purpose of the "buried" state. When should I use it?
+
+If you bury a job, the server will leave it alone until you kick the job. The job won't be reserved while it is buried, and it won't get put into the ready queue.
+
+For example, this is useful in preventing the server from re-entering a timed-out task into the queue when large and unpredicatble run-times are involved. If a client reserves a job, then first buries it, then does its business logic work, then gets stuck in deadlock, the job will remain buried indefinitely, available for inspection by a human -- it will not get rerun by another worker.
+
 h2. How does TTR work?
 
 TTR only applies to a job at the moment it becomes reserved. At that event, a timer (called "time-left" in the job stats) starts counting down from the job's TTR.
