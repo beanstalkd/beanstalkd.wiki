@@ -20,4 +20,4 @@ Yes, although this is handled by the clients, just as with memcached. The beanst
 
 * *Does the protocol help implement blocking, or is that the domain of the client libraries? In other words, do the client libraries themselves still have to poll?*
 
-Yes, there is a blacking "reserve" command in the beanstalk protocol. A client can simply try to read the response -- this will block until a job is available and reserved for the client.
+Yes, there is a blocking "reserve" command in the beanstalk protocol. A client can simply try to read the response -- this will block until a job is available and reserved for the client.
