@@ -10,9 +10,7 @@ Also see "About This Blog: Beanstalk Messaging Queue":http://nubyonrails.com/art
 
 h2. Are the jobs persistent? What happens if the power goes out?
 
-Persistence is next on the to-do list. It'll be available in version 1.4. See the [[Roadmap]] for more.
-
-Currently beanstalkd is an in-memory-only queue; there's no persistence. We started out this way for simplicity and speed -- we wanted to get a useful tool out the door as soon as possible.
+Yes; if you choose, you can use the "-b" option, and beanstalkd will write all jobs to a binlog. If the power goes out, you can restart beanstalkd with the same option and it will recover the contents of the log.
 
 h2. Does beanstalk inherently support distributed servers?
 
