@@ -1,4 +1,4 @@
-<dl>
+h1. Frequently Asked Questions for beanstalkd
 
 * *How does it work, high-level?*
 
