@@ -2,6 +2,8 @@ Welcome to the beanstalkd wiki!
 
 [[FAQ]]
 
+[[Roadmap]]
+
 "Download":http://xph.us/software/beanstalkd/download.html
 
 "Client libraries":http://xph.us/software/beanstalkd/client.html
