@@ -1,6 +1,7 @@
 Feel free to add to this list.
 
  * C: "evbsc":http://github.com/bergundy/evbsc
+ * C: "libbeanstalkclient":http://github.com/bergundy/libbeanstalkclient/
  * Common Lisp: "cl-beanstalk":http://github.com/antifuchs/cl-beanstalk
  * Erlang: "erlang-beanstalk":http://github.com/tim/erlang-beanstalk
  * Go: "beanstalk.go":http://github.com/kr/beanstalk.go
