@@ -13,6 +13,7 @@ Feel free to add to this list.
  * OCaml: "beanstalk-client-ocaml":http://github.com/dustin/beanstalk-client-ocaml
  * Perl: "Beanstalk::Client":http://search.cpan.org/dist/Beanstalk-Client/
  * Perl: "Queue::Beanstalk":http://search.cpan.org/dist/Queue-Beanstalk/
+ * Perl: "AnyEvent::Beanstalk":http://search.cpan.org/dist/AnyEvent-Beanstalk/
  * PHP: "pheanstalk":http://github.com/pda/pheanstalk/
  * PHP: "beanstalk":http://sourceforge.net/projects/beanstalk/
  * Python: "pybeanstalk":http://code.google.com/p/pybeanstalk/
