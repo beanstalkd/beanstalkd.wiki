@@ -8,6 +8,7 @@ Feel free to add to this list.
  * Haskell: "hbeanstalk":http://github.com/scsibug/hbeanstalk
  * Io: "beanstalk-client-io":http://github.com/iamaleksey/beanstalk-client-io/
  * Java: "JavaBeanstalkClient":http://github.com/RTykulsker/JavaBeanstalkClient/
+ * Java: "Apache Camel component":http://github.com/alaz/camel-beanstalk
  * Node.js: "nodestalker":http://github.com/pascalopitz/nodestalker
  * Node.js: "beanstalk.js":http://github.com/fictorial/beanstalk.js
  * OCaml: "beanstalk-client-ocaml":http://github.com/dustin/beanstalk-client-ocaml
