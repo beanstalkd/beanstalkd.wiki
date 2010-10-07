@@ -21,6 +21,7 @@ Feel free to add to this list.
  * Python: "beanstalkc":http://github.com/earl/beanstalkc/ - and a "Django wrapper":http://github.com/jonasvp/django-beanstalkd/
  * Rails: "async-observer":http://async-observer.rubyforge.org/
  * Ruby: "beanstalk-client-ruby":http://beanstalk.rubyforge.org/ — to install, type @gem install beanstalk-client@
+ * Ruby: "stalker":http://github.com/adamwiggins/stalker - ruby beanstalkd simple library
  * Ruby EventMachine: "em-jack":http://github.com/dj2/em-jack
  * Scheme: "beanscheme":http://github.com/ocorcoll/beanscheme
  * .NET/C#: "beanstalk-sharp":http://github.com/jtdowney/beanstalk-sharp
