@@ -29,7 +29,7 @@ Feel free to add to this list.
    type @gem install beanstalk-client@)
  * Ruby: [stalker](http://github.com/adamwiggins/stalker - ruby beanstalkd
    simple library)
- * Ruby [ventMachin]( "em-jack":http://github.com/dj2/em-jack)
+ * Ruby EventMachine: [em-jack](http://github.com/dj2/em-jack)
  * Scheme: [beanscheme](http://github.com/ocorcoll/beanscheme)
  * .NET/C#: [beanstalk-sharp](http://github.com/jtdowney/beanstalk-sharp)
  * .NET/C#: [libBeanstalk.NET](http://github.com/sdether/libBeanstalk.NET)
