@@ -2,7 +2,8 @@ Feel free to add to this list.
 
  * C: [evbsc](http://github.com/bergundy/evbsc)
  * C: [libbeanstalkclient](http://github.com/bergundy/libbeanstalkclient/)
- * Common [is]( "cl-beanstalk":http://github.com/antifuchs/cl-beanstalk)
+ * Django: [django-beanstalkd](http://github.com/jonasvp/django-beanstalkd/)
+ * Common Lisp: [cl-beanstalk](http://github.com/antifuchs/cl-beanstalk)
  * Erlang: [erlang-beanstalk](http://github.com/tim/erlang-beanstalk)
  * Go: [beanstalk.go](http://github.com/kr/beanstalk.go)
  * Haskell: [hbeanstalk](http://github.com/scsibug/hbeanstalk)
@@ -15,20 +16,19 @@ Feel free to add to this list.
  * Node.js: [beanstalk.js](http://github.com/fictorial/beanstalk.js)
  * OCaml:
    [beanstalk-client-ocaml](http://github.com/dustin/beanstalk-client-ocaml)
- * Perl: [Beanstal](:Client":http://search.cpan.org/dist/Beanstalk-Client/)
- * Perl: [Queu](:Beanstalk":http://search.cpan.org/dist/Queue-Beanstalk/)
+ * Perl: [Beanstalk::Client](http://search.cpan.org/dist/Beanstalk-Client/)
+ * Perl: [Queue::Beanstalk](http://search.cpan.org/dist/Queue-Beanstalk/)
  * Perl:
-   [AnyEven](:Beanstalk":http://search.cpan.org/dist/AnyEvent-Beanstalk/)
+   [AnyEvent::Beanstalk](http://search.cpan.org/dist/AnyEvent-Beanstalk/)
  * PHP: [pheanstalk](http://github.com/pda/pheanstalk/)
  * PHP: [beanstalk](http://sourceforge.net/projects/beanstalk/)
  * Python: [pybeanstalk](http://code.google.com/p/pybeanstalk/)
- * Python: [beanstalkc](http://github.com/earl/beanstalkc/ - and a "Django
-   wrapper":http://github.com/jonasvp/django-beanstalkd/)
+ * Python: [beanstalkc](http://github.com/earl/beanstalkc/)
  * Rails: [async-observer](http://async-observer.rubyforge.org/)
  * Ruby: [beanstalk-client-ruby](http://beanstalk.rubyforge.org/ — to install,
    type @gem install beanstalk-client@)
- * Ruby: [stalker](http://github.com/adamwiggins/stalker - ruby beanstalkd
-   simple library)
+ * Ruby: [stalker](http://github.com/adamwiggins/stalker) - ruby beanstalkd
+   simple library
  * Ruby EventMachine: [em-jack](http://github.com/dj2/em-jack)
  * Scheme: [beanscheme](http://github.com/ocorcoll/beanscheme)
  * .NET/C#: [beanstalk-sharp](http://github.com/jtdowney/beanstalk-sharp)
