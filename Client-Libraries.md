@@ -11,6 +11,7 @@ Feel free to add to this list.
    [beanstalk-client-io](http://github.com/iamaleksey/beanstalk-client-io/)
  * Java:
    [JavaBeanstalkClient](http://github.com/RTykulsker/JavaBeanstalkClient/)
+ * Java: [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
  * Java: [Apache Camel component](http://github.com/osinka/camel-beanstalk)
  * Node.js: [nodestalker](http://github.com/pascalopitz/nodestalker)
  * Node.js: [beanstalk.js](http://github.com/fictorial/beanstalk.js)
