@@ -10,10 +10,11 @@ Feel free to add to this list.
  * Haskell: [hbeanstalk](http://github.com/scsibug/hbeanstalk)
  * Io:
    [beanstalk-client-io](http://github.com/iamaleksey/beanstalk-client-io/)
+ * Java: [Apache Camel component](http://github.com/osinka/camel-beanstalk)
+ * Java: [Beanstemc](https://github.com/safl/beanstemc)
  * Java:
    [JavaBeanstalkClient](http://github.com/RTykulsker/JavaBeanstalkClient/)
  * Java: [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
- * Java: [Apache Camel component](http://github.com/osinka/camel-beanstalk)
  * Node.js: [nodestalker](http://github.com/pascalopitz/nodestalker)
  * Node.js: [beanstalk.js](http://github.com/fictorial/beanstalk.js)
  * OCaml:
