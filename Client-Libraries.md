@@ -25,6 +25,7 @@ Feel free to add to this list.
    [AnyEvent::Beanstalk](http://search.cpan.org/dist/AnyEvent-Beanstalk/)
  * PHP: [pheanstalk](http://github.com/pda/pheanstalk/)
  * PHP: [beanstalk](http://sourceforge.net/projects/beanstalk/)
+ * PHP: [beanstalk](https://github.com/davidpersson/beanstalk) - minimalistic
  * Python: [pybeanstalk](http://code.google.com/p/pybeanstalk/)
  * Python: [beanstalkc](http://github.com/earl/beanstalkc/)
  * Rails: [async-observer](http://async-observer.rubyforge.org/)
