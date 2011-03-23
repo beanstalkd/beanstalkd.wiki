@@ -35,6 +35,7 @@ Feel free to add to this list.
    simple library
  * Ruby EventMachine: [em-jack](http://github.com/dj2/em-jack)
  * Scheme: [beanscheme](http://github.com/ocorcoll/beanscheme)
+ * Scheme (Chicken): [hen](https://github.com/joseph-gay/cscm-hen)
  * .NET/C#: [beanstalk-sharp](http://github.com/jtdowney/beanstalk-sharp)
  * .NET/C#: [libBeanstalk.NET](http://github.com/sdether/libBeanstalk.NET)
 
