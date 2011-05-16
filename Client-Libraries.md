@@ -30,7 +30,7 @@ Feel free to add to this list.
  * Python: [beanstalkc](http://github.com/earl/beanstalkc/)
  * Rails: [async-observer](http://async-observer.rubyforge.org/)
  * Ruby: [beanstalk-client-ruby](http://beanstalk.rubyforge.org/) — to install,
-   type @gem install beanstalk-client@
+   type `gem install beanstalk-client`
  * Ruby: [stalker](http://github.com/adamwiggins/stalker) - ruby beanstalkd
    simple library
  * Ruby EventMachine: [em-jack](http://github.com/dj2/em-jack)
