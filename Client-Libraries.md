@@ -23,7 +23,7 @@ Feel free to add to this list.
  * Perl: [Queue::Beanstalk](http://search.cpan.org/dist/Queue-Beanstalk/)
  * Perl:
    [AnyEvent::Beanstalk](http://search.cpan.org/dist/AnyEvent-Beanstalk/)
- * PHP: [pheanstalk](http://github.com/pda/pheanstalk/)
+ * PHP: [Pheanstalk](http://github.com/pda/pheanstalk/) - comprehensive, rigorously unit tested, PHP 5.2+
  * PHP: [beanstalk](http://sourceforge.net/projects/beanstalk/)
  * PHP: [beanstalk](https://github.com/davidpersson/beanstalk) - minimalistic
  * Python: [pybeanstalk](http://code.google.com/p/pybeanstalk/)
