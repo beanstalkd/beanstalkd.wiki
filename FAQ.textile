@@ -22,7 +22,7 @@ There is a blocking "reserve" command in the beanstalk protocol. A client can si
 
 h2. What if I want to poll? Is there a reserve command with a timeout?
 
-Yes, as of version 1.1. The command is "reserve-with-timeout". Full details are in the "protocol doc":http://github.com/kr/beanstalkd/tree/v1.1/doc/protocol.txt?raw=true.
+Yes, as of version 1.1. The command is "reserve-with-timeout". Full details are in the "protocol doc":https://raw.github.com/kr/beanstalkd/master/doc/protocol.txt.
 
 h2. What are tubes and how do they work?
 
