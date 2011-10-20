@@ -24,6 +24,7 @@ Feel free to add to this list.
  * Perl: [Queue::Beanstalk](http://search.cpan.org/dist/Queue-Beanstalk/)
  * Perl:
    [AnyEvent::Beanstalk](http://search.cpan.org/dist/AnyEvent-Beanstalk/)
+ * PHP: [php-beanstalk](https://github.com/nil-zhang/php-beanstalk/) php c extension beanstalkd client, multi-server support, high performance, using libbeanstalkclient
  * PHP: [Pheanstalk](http://github.com/pda/pheanstalk/) - comprehensive, rigorously unit tested, PHP 5.2+
  * PHP: [beanstalk](http://sourceforge.net/projects/beanstalk/)
  * PHP: [beanstalk](https://github.com/davidpersson/beanstalk) - minimalistic
