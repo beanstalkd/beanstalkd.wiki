@@ -35,6 +35,7 @@ Feel free to add to this list.
    type `gem install beanstalk-client`
  * Ruby: [stalker](http://github.com/han/stalker) - ruby beanstalkd
    simple library
+ * Ruby: [cod](https://github.com/kschiess/cod) - IPC made simple, also features a beanstalk channel implementation
  * Ruby EventMachine: [em-jack](http://github.com/dj2/em-jack)
  * Scheme: [beanscheme](http://github.com/ocorcoll/beanscheme)
  * Scheme (Chicken): [hen](https://github.com/joseph-gay/cscm-hen)
