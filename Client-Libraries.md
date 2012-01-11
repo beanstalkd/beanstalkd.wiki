@@ -28,6 +28,7 @@ Feel free to add to this list.
  * PHP: [Pheanstalk](http://github.com/pda/pheanstalk/) - comprehensive, rigorously unit tested, PHP 5.2+
  * PHP: [beanstalk](http://sourceforge.net/projects/beanstalk/)
  * PHP: [beanstalk](https://github.com/davidpersson/beanstalk) - minimalistic
+ * PHP: [bsTools](https://github.com/jimbojsb/bstools) - CLI management toolset for beanstalk. built on symfony and pheanstalk.
  * Python: [pybeanstalk](http://code.google.com/p/pybeanstalk/)
  * Python: [beanstalkc](http://github.com/earl/beanstalkc/)
  * Rails: [async-observer](http://async-observer.rubyforge.org/)
