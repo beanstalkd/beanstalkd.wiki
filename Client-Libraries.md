@@ -16,6 +16,7 @@ Feel free to add to this list.
  * Java:
    [JavaBeanstalkClient](http://github.com/RTykulsker/JavaBeanstalkClient/)
  * Java: [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
+ * Node.js: [fivebeans](https://github.com/ceejbot/fivebeans)
  * Node.js: [nodestalker](http://github.com/pascalopitz/nodestalker)
  * Node.js: [node-beanstalk-client](https://github.com/benlund/node-beanstalk-client)
  * OCaml:
