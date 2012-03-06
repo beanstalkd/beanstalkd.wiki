@@ -2,6 +2,7 @@ Feel free to add to this list.
 
  * C: [evbsc](http://github.com/bergundy/evbsc)
  * C: [libbeanstalkclient](http://github.com/bergundy/libbeanstalkclient/)
+ * C/C++: [beanstalk-client](https://github.com/deepfryed/beanstalk-client)
  * C++: [beanstalk++](https://github.com/mostphotos/beanstalkpp)
  * Clojure: [beanstalk](https://github.com/drsnyder/beanstalk)
  * Django: [django-beanstalkd](http://github.com/jonasvp/django-beanstalkd/)
