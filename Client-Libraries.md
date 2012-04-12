@@ -10,6 +10,8 @@ Feel free to add to this list.
  * Erlang: [erlang-beanstalk](http://github.com/tim/erlang-beanstalk)
  * Go: [beanstalk](http://github.com/kr/beanstalk)
  * Go: [gobeanstalk](http://github.com/iwanbk/gobeanstalk)
+ * Go: [gostalk](https://github.com/manveru/gostalk)
+ * Go: [lentil](https://github.com/nutrun/lentil)
  * Haskell: [hbeanstalk](http://github.com/scsibug/hbeanstalk)
  * Io:
    [beanstalk-client-io](http://github.com/iamaleksey/beanstalk-client-io/)
