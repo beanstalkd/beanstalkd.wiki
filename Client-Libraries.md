@@ -9,6 +9,7 @@ Feel free to add to this list.
  * Common Lisp: [cl-beanstalk](http://github.com/antifuchs/cl-beanstalk)
  * Erlang: [erlang-beanstalk](http://github.com/tim/erlang-beanstalk)
  * Go: [beanstalk](http://github.com/kr/beanstalk)
+ * Go: [gobeanstalk](http://github.com/iwanbk/gobeanstalk)
  * Haskell: [hbeanstalk](http://github.com/scsibug/hbeanstalk)
  * Io:
    [beanstalk-client-io](http://github.com/iamaleksey/beanstalk-client-io/)
