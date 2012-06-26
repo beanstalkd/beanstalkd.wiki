@@ -18,7 +18,7 @@ Feel free to add to this list.
  * Java: [Apache Camel component](http://github.com/osinka/camel-beanstalk)
  * Java: [Beanstemc](https://github.com/safl/beanstemc)
  * Java:
-   [JavaBeanstalkClient](http://github.com/RTykulsker/JavaBeanstalkClient/)
+   [JavaBeanstalkClient](https://github.com/jpeffer/JavaBeanstalkClient)
  * Java: [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
  * Node.js: [fivebeans](https://github.com/ceejbot/fivebeans)
  * Node.js: [nodestalker](http://github.com/pascalopitz/nodestalker)
