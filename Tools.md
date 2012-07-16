@@ -1,5 +1,5 @@
 Some community tools for managing beanstalkd.
 
-* https://github.com/dustin/beanstalk-tools
-* https://github.com/andreisavu/django-jack
-* http://mnapoli.github.com/phpBeanstalkdAdmin/
+* [beanstalk-tools](https://github.com/dustin/beanstalk-tools)
+* [django-jack](https://github.com/andreisavu/django-jack)
+* [phpBeanstalkdAdmin](http://mnapoli.github.com/phpBeanstalkdAdmin/)
