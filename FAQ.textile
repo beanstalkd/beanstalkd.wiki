@@ -38,7 +38,7 @@ For example, this is useful in preventing the server from re-entering a timed-ou
 
 h2. Is there any web administration interface? 
 
-Yes. "django-jack":http://github.com/andreisavu/django-jack, minimal but good enough for small tasks. 
+Yes. A list of administration and monitoring tools is available on the "Tools":https://github.com/kr/beanstalkd/wiki/Tools page.
 
 h2. How does TTR work?
 
