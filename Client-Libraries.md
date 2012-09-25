@@ -8,7 +8,6 @@ Feel free to add to this list.
  * Django: [django-beanstalkd](http://github.com/jonasvp/django-beanstalkd/)
  * Common Lisp: [cl-beanstalk](http://github.com/antifuchs/cl-beanstalk)
  * Erlang: [erlang-beanstalk](http://github.com/tim/erlang-beanstalk)
- * Lua: [beanstalk-lua](https://github.com/mwild1/beanstalk-lua)
  * Go: [beanstalk](http://github.com/kr/beanstalk)
  * Go: [gobeanstalk](http://github.com/iwanbk/gobeanstalk)
  * Go: [gostalk](https://github.com/manveru/gostalk)
@@ -21,6 +20,7 @@ Feel free to add to this list.
  * Java:
    [JavaBeanstalkClient](https://github.com/jpeffer/JavaBeanstalkClient)
  * Java: [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
+ * Lua: [beanstalk-lua](https://github.com/mwild1/beanstalk-lua)
  * Node.js: [fivebeans](https://github.com/ceejbot/fivebeans)
  * Node.js: [nodestalker](http://github.com/pascalopitz/nodestalker)
  * Node.js: [node-beanstalk-client](https://github.com/benlund/node-beanstalk-client)
