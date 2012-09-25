@@ -8,6 +8,7 @@ Feel free to add to this list.
  * Django: [django-beanstalkd](http://github.com/jonasvp/django-beanstalkd/)
  * Common Lisp: [cl-beanstalk](http://github.com/antifuchs/cl-beanstalk)
  * Erlang: [erlang-beanstalk](http://github.com/tim/erlang-beanstalk)
+ * Lua: [beanstalk-lua](https://github.com/mwild1/beanstalk-lua)
  * Go: [beanstalk](http://github.com/kr/beanstalk)
  * Go: [gobeanstalk](http://github.com/iwanbk/gobeanstalk)
  * Go: [gostalk](https://github.com/manveru/gostalk)
