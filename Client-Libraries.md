@@ -20,6 +20,7 @@ Feel free to add to this list.
  * Java:
    [JavaBeanstalkClient](https://github.com/jpeffer/JavaBeanstalkClient)
  * Java: [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
+ * Lua: [haricot](https://github.com/catwell/haricot)
  * Node.js: [fivebeans](https://github.com/ceejbot/fivebeans)
  * Node.js: [nodestalker](http://github.com/pascalopitz/nodestalker)
  * Node.js: [node-beanstalk-client](https://github.com/benlund/node-beanstalk-client)
