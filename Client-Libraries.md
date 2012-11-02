@@ -39,8 +39,9 @@ Feel free to add to this list.
  * Python: [pybeanstalk](http://code.google.com/p/pybeanstalk/)
  * Python: [beanstalkc](http://github.com/earl/beanstalkc/)
  * Rails: [async-observer](http://async-observer.rubyforge.org/)
+ * Ruby: [beaneater](http://beanstalkd.github.com/beaneater) - new ruby beanstalkd client
  * Ruby: [beanstalk-client-ruby](http://beanstalk.rubyforge.org/) — to install,
-   type `gem install beanstalk-client`
+   type `gem install beanstalk-client` (deprecated)
  * Ruby: [stalker](http://github.com/han/stalker) - ruby beanstalkd
    simple library
  * Ruby: [cod](https://github.com/kschiess/cod) - IPC made simple, also features a beanstalk channel implementation
