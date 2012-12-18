@@ -35,6 +35,7 @@ Feel free to add to this list.
  * PHP: [beanstalk](http://sourceforge.net/projects/beanstalk/)
  * PHP: [beanstalk](https://github.com/davidpersson/beanstalk) - minimalistic
  * PHP: [bsTools](https://github.com/jimbojsb/bstools) - CLI management toolset for beanstalk. built on symfony and pheanstalk.
+ * PHP: [drymekPheanstalkBundle](https://github.com/drymek/PheanstalkBundle) - Pheanstalk Symfony 2 integration & Web management toolset for beanstalk.
  * PHP: [LeezyPheanstalkBundle](https://github.com/armetiz/LeezyPheanstalkBundle) - Pheanstalk Symfony 2 integration & CLI management toolset for beanstalk.
  * Python: [pybeanstalk](http://code.google.com/p/pybeanstalk/)
  * Python: [beanstalkc](http://github.com/earl/beanstalkc/)
