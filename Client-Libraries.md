@@ -39,6 +39,7 @@ Feel free to add to this list.
  * PHP: [LeezyPheanstalkBundle](https://github.com/armetiz/LeezyPheanstalkBundle) - Pheanstalk Symfony 2 integration & CLI management toolset for beanstalk.
  * Python: [pybeanstalk](http://code.google.com/p/pybeanstalk/)
  * Python: [beanstalkc](http://github.com/earl/beanstalkc/)
+ * Python: [beanstalkt](https://bitbucket.org/nephics/beanstalkt) - An async beanstalkd client for Tornado
  * Rails: [async-observer](http://async-observer.rubyforge.org/)
  * Ruby: [beaneater](http://beanstalkd.github.com/beaneater) - new ruby beanstalkd client
  * Ruby: [beanstalk-client-ruby](http://beanstalk.rubyforge.org/) — to install,
