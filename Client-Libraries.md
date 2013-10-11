@@ -26,6 +26,7 @@ Feel free to add to this list.
  * Node.js: [node-beanstalk-client](https://github.com/benlund/node-beanstalk-client)
  * OCaml:
    [beanstalk-client-ocaml](http://github.com/dustin/beanstalk-client-ocaml)
+ * OCaml: [obeanstalk](https://github.com/rgrinberg/obeanstalk) - Async based. More idiomatic & complete.
  * Perl: [Beanstalk::Client](http://search.cpan.org/dist/Beanstalk-Client/)
  * Perl: [Queue::Beanstalk](http://search.cpan.org/dist/Queue-Beanstalk/)
  * Perl:
