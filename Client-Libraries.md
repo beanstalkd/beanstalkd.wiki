@@ -68,3 +68,7 @@ You can find the bleeding-edge [latest protocol.txt in git][headprotocol].
 
 [protocol]: http://github.com/kr/beanstalkd/tree/v1.3/doc/protocol.txt
 [headprotocol]: http://github.com/kr/beanstalkd/tree/master/doc/protocol.txt
+
+## Tools
+
+Are listed on this [wiki page](http://github.com/kr/beanstalkd/wiki/Tools).
