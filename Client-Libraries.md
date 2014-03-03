@@ -24,6 +24,7 @@ Feel free to add to this list.
  * Node.js: [fivebeans](https://github.com/ceejbot/fivebeans)
  * Node.js: [nodestalker](http://github.com/pascalopitz/nodestalker)
  * Node.js: [node-beanstalk-client](https://github.com/benlund/node-beanstalk-client)
+ * Node.js: [node-beanstalkd](https://github.com/robinjoseph08/node-beanstalkd)
  * OCaml:
    [beanstalk-client-ocaml](http://github.com/dustin/beanstalk-client-ocaml)
  * OCaml: [obeanstalk](https://github.com/rgrinberg/obeanstalk) - Async based. More idiomatic & complete.
