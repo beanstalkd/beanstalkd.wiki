@@ -21,6 +21,7 @@ Feel free to add to this list.
    [JavaBeanstalkClient](https://github.com/jpeffer/JavaBeanstalkClient)
  * Java: [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
  * Lua: [haricot](https://github.com/catwell/haricot)
+ * Lua: [lua-resty-beanstalkd](https://github.com/smallfish/lua-resty-beanstalkd) - Non-blocking beanstalkd client lib for ngx_lua
  * Node.js: [fivebeans](https://github.com/ceejbot/fivebeans)
  * Node.js: [nodestalker](http://github.com/pascalopitz/nodestalker)
  * Node.js: [node-beanstalk-client](https://github.com/benlund/node-beanstalk-client)
