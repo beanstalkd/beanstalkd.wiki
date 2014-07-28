@@ -8,6 +8,7 @@
 * [django-Jack](https://github.com/andreisavu/django-jack) Beanstalkd web administration interface
 * [phpBeanstalkdAdmin](http://mnapoli.github.com/phpBeanstalkdAdmin/) monitoring and administration interface
 * [beanstalkd_view](https://github.com/denniskuczynski/beanstalkd_view) Sinatra app to manage beanstalkd Queues
+* [ZfBeanstalkdUI](https://github.com/nickurt/beanstalkd-ui) Beanstalkd (Admin) UI for Zend Framework 2
 
 ## Misc
 * [beanstalk-tools](https://github.com/dustin/beanstalk-tools) CLI to Dump various stats, and nagios plugin
