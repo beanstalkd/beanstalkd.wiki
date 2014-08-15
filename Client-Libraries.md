@@ -12,6 +12,7 @@ Feel free to add to this list.
  * Go: [gobeanstalk](http://github.com/iwanbk/gobeanstalk)
  * Go: [gostalk](https://github.com/manveru/gostalk)
  * Go: [lentil](https://github.com/nutrun/lentil)
+ * Go: [cmdstalk](https://github.com/99designs/cmdstalk) - beanstalkd broker; run jobs as unix commands
  * Haskell: [hbeanstalk](http://github.com/scsibug/hbeanstalk)
  * Io:
    [beanstalk-client-io](http://github.com/iamaleksey/beanstalk-client-io/)
