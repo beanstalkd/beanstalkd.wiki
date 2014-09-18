@@ -5,6 +5,7 @@ Feel free to add to this list.
  * C/C++: [beanstalk-client](https://github.com/deepfryed/beanstalk-client)
  * C++: [beanstalk++](https://github.com/mostphotos/beanstalkpp)
  * Clojure: [beanstalk](https://github.com/drsnyder/beanstalk)
+ * Clojure: [beanstalk-clj](https://github.com/soasme/beanstalk-clj)
  * Django: [django-beanstalkd](http://github.com/jonasvp/django-beanstalkd/)
  * Common Lisp: [cl-beanstalk](http://github.com/antifuchs/cl-beanstalk)
  * Erlang: [erlang-beanstalk](http://github.com/tim/erlang-beanstalk)
