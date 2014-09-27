@@ -1,1 +1,1 @@
-See our [milestones](https://github.com/kr/beanstalkd/issues/milestones) in the issue tracker.
+See our [milestones](https://github.com/kr/beanstalkd/milestones) in the issue tracker.
