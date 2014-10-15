@@ -31,6 +31,7 @@ Feel free to add to this list.
    - [Beanstemc](https://github.com/safl/beanstemc)
    - [JavaBeanstalkClient](https://github.com/jpeffer/JavaBeanstalkClient)
    - [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
+   - [Beanstalkc](https://github.com/dinstone/com.dinstone.beanstalkc)
  * Lua
    - [haricot](https://github.com/catwell/haricot)
    - [lua-resty-beanstalkd](https://github.com/smallfish/lua-resty-beanstalkd) - Non-blocking beanstalkd client lib for ngx_lua
