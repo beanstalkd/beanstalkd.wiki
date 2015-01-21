@@ -72,6 +72,8 @@ Feel free to add to this list.
    - [backburner](https://github.com/nesquena/backburner) - Resque-like library for beanstalkd
  * Ruby EventMachine
    - [em-jack](http://github.com/dj2/em-jack)
+ * Rust
+   - [beanstalkd](https://github.com/schickling/rust-beanstalkd)
  * Scheme
    - [beanscheme](http://github.com/ocorcoll/beanscheme)
  * Scheme (Chicken)
