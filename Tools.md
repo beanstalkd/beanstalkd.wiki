@@ -11,6 +11,7 @@
 * [beanstalkd_view](https://github.com/denniskuczynski/beanstalkd_view) Sinatra app to manage beanstalkd Queues
 * [ZfBeanstalkdUI](https://github.com/nickurt/beanstalkd-ui) Beanstalkd (Admin) UI for Zend Framework 2
 
-## Misc
+## CLI
+* [beanstalkd-cli](https://github.com/schickling/beanstalkd-cli) Beanstalkd CLI tool
 * [beanstalk-tools](https://github.com/dustin/beanstalk-tools) CLI to Dump various stats, and nagios plugin
 * [Queueit](https://github.com/chexov/queueit/) CLI interface to integrate beanstalkd into shell scripts.
