@@ -15,3 +15,4 @@
 * [beanstalkd-cli](https://github.com/schickling/beanstalkd-cli) Beanstalkd CLI tool
 * [beanstalk-tools](https://github.com/dustin/beanstalk-tools) CLI to Dump various stats, and nagios plugin
 * [Queueit](https://github.com/chexov/queueit/) CLI interface to integrate beanstalkd into shell scripts.
+* [beanstool](https://github.com/tyba/beanstool) Dependency free beanstalkd admin tool, written in Go
