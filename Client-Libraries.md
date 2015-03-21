@@ -81,6 +81,7 @@ Feel free to add to this list.
  * .NET/C#
    - [beanstalk-sharp](http://github.com/jtdowney/beanstalk-sharp)
    - [libBeanstalk.NET](http://github.com/sdether/libBeanstalk.NET)
+   - [Turbocharged.Beanstalk](https://github.com/jennings/Turbocharged.Beanstalk)
 
 ## Others
 
