@@ -7,6 +7,8 @@ Feel free to add to this list.
    - [beanstalk-client](https://github.com/deepfryed/beanstalk-client)
  * C++
    - [beanstalk++](https://github.com/mostphotos/beanstalkpp)
+ * Chrome App
+   - Beanstalk dashboard via [chrome store](https://chrome.google.com/webstore/detail/beanstalkd-dashboard/dakkekjnlffnecpmdiamebeooimjnipm) or [github](https://github.com/pascalopitz/beanstalk-dashboard-for-chrome)
  * Clojure
    - [beanstalk](https://github.com/drsnyder/beanstalk)
    - [beanstalk-clj](https://github.com/soasme/beanstalk-clj)
