@@ -37,6 +37,8 @@ Feel free to add to this list.
  * Lua
    - [haricot](https://github.com/catwell/haricot)
    - [lua-resty-beanstalkd](https://github.com/smallfish/lua-resty-beanstalkd) - Non-blocking beanstalkd client lib for ngx_lua
+ * Nim
+   - [beanstalkd.nim](https://github.com/tormaroe/beanstalkd.nim)
  * Node.js
    - [fivebeans](https://github.com/ceejbot/fivebeans)
    - [nodestalker](http://github.com/pascalopitz/nodestalker)
