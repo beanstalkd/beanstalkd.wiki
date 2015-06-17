@@ -75,7 +75,7 @@ Feel free to add to this list.
    - [cod](https://github.com/kschiess/cod) - IPC made simple, also features a beanstalk channel implementation
    - [backburner](https://github.com/nesquena/backburner) - Resque-like library for beanstalkd
  * Ruby EventMachine
-   - [em-jack](http://github.com/dj2/em-jack)
+   - [em-jack](https://github.com/igrigorik/em-jack)
  * Rust
    - [beanstalkd](https://github.com/schickling/rust-beanstalkd)
  * Scheme
