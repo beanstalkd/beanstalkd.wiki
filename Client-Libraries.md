@@ -32,6 +32,7 @@ Feel free to add to this list.
    - [Apache Camel component](http://github.com/osinka/camel-beanstalk)
    - [Beanstemc](https://github.com/safl/beanstemc)
    - [JavaBeanstalkClient](https://github.com/jpeffer/JavaBeanstalkClient)
+   - [JavaBeanstalkClient](https://github.com/lkesteloot/JavaBeanstalkClient) (fork)
    - [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
    - [Beanstalkc](https://github.com/dinstone/com.dinstone.beanstalkc)
  * Lua
