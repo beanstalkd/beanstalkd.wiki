@@ -16,3 +16,4 @@
 * [beanstalk-tools](https://github.com/dustin/beanstalk-tools) CLI to Dump various stats, and nagios plugin
 * [Queueit](https://github.com/chexov/queueit/) CLI interface to integrate beanstalkd into shell scripts.
 * [beanstool](https://github.com/tyba/beanstool) Dependency free beanstalkd admin tool, written in Go
+* [artisan-beans](https://github.com/pmatseykanets/artisan-beans) Beanstalkd artisan CLI admin tool for Laravel 5 projects. Uses [Pheanstalk](https://github.com/pda/pheanstalk/) library under the hood.
