@@ -55,7 +55,7 @@ Feel free to add to this list.
    - [AnyEvent::Beanstalk](http://search.cpan.org/dist/AnyEvent-Beanstalk/)
  * PHP
    - [php-beanstalk](https://github.com/nil-zhang/php-beanstalk/) c extension, multi-server support, high performance, using libbeanstalkclient
-   - [Pheanstalk](http://github.com/pda/pheanstalk/) - comprehensive, rigorously unit tested, PHP 5.2+
+   - [Pheanstalk](https://github.com/pda/pheanstalk) - comprehensive, rigorously unit tested, PHP 5.3+
    - [beanstalk](http://sourceforge.net/projects/beanstalk/)
    - [beanstalk](https://github.com/davidpersson/beanstalk) - minimalistic
    - [bsTools](https://github.com/jimbojsb/bstools) - CLI management toolset for beanstalk. built on symfony and pheanstalk.
