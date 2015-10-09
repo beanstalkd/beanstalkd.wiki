@@ -62,7 +62,7 @@ Feel free to add to this list.
    - [drymekPheanstalkBundle](https://github.com/drymek/PheanstalkBundle) - Pheanstalk Symfony 2 integration & Web management toolset for beanstalk.
    - [LeezyPheanstalkBundle](https://github.com/armetiz/LeezyPheanstalkBundle) - Pheanstalk Symfony 2 integration & CLI management toolset for beanstalk.
  * Python:
-   - [pybeanstalk](http://code.google.com/p/pybeanstalk/)
+   - [pybeanstalk](https://github.com/beanstalkd/pybeanstalk/)
    - [beanstalkc](http://github.com/earl/beanstalkc/)
    - [beanstalkt](https://bitbucket.org/nephics/beanstalkt) - An async beanstalkd client for Tornado
  * Rails
