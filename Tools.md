@@ -17,6 +17,8 @@
 * [Queueit](https://github.com/chexov/queueit/) CLI interface to integrate beanstalkd into shell scripts.
 * [beanstool](https://github.com/tyba/beanstool) Dependency free beanstalkd admin tool, written in Go
 * [artisan-beans](https://github.com/pmatseykanets/artisan-beans) Beanstalkd artisan CLI admin tool for Laravel 5 projects.
+* [beanwalker](https://github.com/kadekcipta/beanwalker) Very simple interactive console based beanstalkd monitor and admin tool written in Go. 
+
 
 ## Server
 * [beanstalknoded](https://github.com/daarond/beanstalkd-node) Beanstalkd server implemented in node.js
