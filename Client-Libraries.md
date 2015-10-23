@@ -58,6 +58,7 @@ Feel free to add to this list.
    - [Pheanstalk](https://github.com/pda/pheanstalk) - comprehensive, rigorously unit tested, PHP 5.3+
    - [beanstalk](http://sourceforge.net/projects/beanstalk/)
    - [beanstalk](https://github.com/davidpersson/beanstalk) - minimalistic
+   - [Drupal](https://www.drupal.org/project/beanstalkd) - Drupal 6, 7, and 8 client, based on Pheanstalk
    - [bsTools](https://github.com/jimbojsb/bstools) - CLI management toolset for beanstalk. built on symfony and pheanstalk.
    - [drymekPheanstalkBundle](https://github.com/drymek/PheanstalkBundle) - Pheanstalk Symfony 2 integration & Web management toolset for beanstalk.
    - [LeezyPheanstalkBundle](https://github.com/armetiz/LeezyPheanstalkBundle) - Pheanstalk Symfony 2 integration & CLI management toolset for beanstalk.
