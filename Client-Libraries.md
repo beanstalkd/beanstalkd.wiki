@@ -24,6 +24,7 @@ Feel free to add to this list.
    - [gostalk](https://github.com/manveru/gostalk)
    - [lentil](https://github.com/nutrun/lentil)
    - [cmdstalk](https://github.com/99designs/cmdstalk) - beanstalkd broker; run jobs as unix commands
+   - [workers](https://github.com/mikegleasonjr/workers) - process jobs in the same fashion as net/http handlers
  * Haskell
    - [hbeanstalk](http://github.com/scsibug/hbeanstalk)
  * Io
