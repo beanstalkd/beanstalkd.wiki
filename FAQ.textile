@@ -6,8 +6,6 @@ h2. How does it work, high-level?
 
 Beanstalkd is a big to-do list for your distributed application. If there is a unit of work that you want to defer to later (say, sending an email, pushing some data to a slow external service, pulling data from a slow external service, generating high-quality image thumbnails) you put a description of that work, a "job", into beanstalkd. Some processes (such as web request handlers), "producers", put jobs into the queue. Other processes, "workers", take jobs out of the queue and run them.
 
-Also see "About This Blog: Beanstalk Messaging Queue":http://nubyonrails.com/articles/about-this-blog-beanstalk-messaging-queue on nubyonrails.com for an introduction to work-queues in general and beanstalkd in particular.
-
 h2. Are the jobs persistent? What happens if the power goes out?
 
 Yes; if you choose, you can use the "-b" option, and beanstalkd will write all jobs to a binlog. If the power goes out, you can restart beanstalkd with the same option and it will recover the contents of the log.
