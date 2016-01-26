@@ -18,6 +18,7 @@
 * [beanstool](https://github.com/tyba/beanstool) Dependency free beanstalkd admin tool, written in Go
 * [artisan-beans](https://github.com/pmatseykanets/artisan-beans) Beanstalkd artisan CLI admin tool for Laravel 5 projects.
 * [beanwalker](https://github.com/kadekcipta/beanwalker) Very simple interactive console based beanstalkd monitor and admin tool written in Go. 
+* [LeezyPheanstalkBundle](https://github.com/armetiz/LeezyPheanstalkBundle) Symfony2 Bundle that provides a pheanstalk integration with the following : CLI Management, Event Dispatcher, Symfony Profiler, PSR-3 Logger
 
 
 ## Server
