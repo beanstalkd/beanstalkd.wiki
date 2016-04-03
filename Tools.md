@@ -1,5 +1,12 @@
 # Some community tools for managing beanstalkd
 
+## Deployment and automated installation
+* Chef
+ * The [beanstalkd community cookbook](http://community.opscode.com/cookbooks/beanstalkd) can be found here at [escapestudios-cookbooks/beanstalkd](https://github.com/escapestudios-cookbooks/beanstalkd).
+ * [digitalpioneers/public-cookbooks](https://github.com/digitalpioneers/public-cookbooks)
+* Puppet
+ * [Jimdo/puppet-beanstalkd](https://github.com/Jimdo/puppet-beanstalkd)
+
 ## Graphing
 * [beanstalk_munin] (https://github.com/urbanairship/beanstalk-munin) 6 graphs for Munin 
 * [beanstalk-munin-php] (https://github.com/FGM/beanstalk-munin-php) PHP port of [beanstalk_munin] (https://github.com/urbanairship/beanstalk-munin).
