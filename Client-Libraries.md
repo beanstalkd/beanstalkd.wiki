@@ -55,6 +55,7 @@ Feel free to add to this list.
    - [Queue::Beanstalk](http://search.cpan.org/dist/Queue-Beanstalk/)
    - [AnyEvent::Beanstalk](http://search.cpan.org/dist/AnyEvent-Beanstalk/)
  * PHP
+   - [amphp/beanstalk](https://github.com/amphp/beanstalk) Async beanstalk client based on Amp
    - [php-beanstalk](https://github.com/nil-zhang/php-beanstalk/) c extension, multi-server support, high performance, using libbeanstalkclient
    - [Pheanstalk](https://github.com/pda/pheanstalk) - comprehensive, rigorously unit tested, PHP 5.3+
    - [beanstalk](http://sourceforge.net/projects/beanstalk/)
