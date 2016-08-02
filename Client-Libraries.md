@@ -66,6 +66,7 @@ Feel free to add to this list.
    - [bsTools](https://github.com/jimbojsb/bstools) - CLI management toolset for beanstalk. built on symfony and pheanstalk.
    - [drymekPheanstalkBundle](https://github.com/drymek/PheanstalkBundle) - Pheanstalk Symfony 2 integration & Web management toolset for beanstalk.
    - [LeezyPheanstalkBundle](https://github.com/armetiz/LeezyPheanstalkBundle) - Pheanstalk Symfony 2 integration & CLI management toolset for beanstalk.
+   - [Beanspeak](https://github.com/phalcongelist/beanspeak) - Client for Beanstalk delivered as a C-extension for PHP
  * Python:
    - [pybeanstalk](https://github.com/beanstalkd/pybeanstalk/)
    - [beanstalkc](http://github.com/earl/beanstalkc/)
