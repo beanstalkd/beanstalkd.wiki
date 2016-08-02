@@ -18,6 +18,8 @@ Feel free to add to this list.
    - [cl-beanstalk](http://github.com/antifuchs/cl-beanstalk)
  * Erlang
    - [erlang-beanstalk](http://github.com/tim/erlang-beanstalk)
+   - [ebeanstalkd](https://github.com/silviucpp/ebeanstalkd)
+   - [beanstalkd-consumer](https://github.com/silviucpp/beanstalkd-consumer)
  * Go
    - [beanstalk](http://github.com/kr/beanstalk)
    - [gobeanstalk](http://github.com/iwanbk/gobeanstalk)
