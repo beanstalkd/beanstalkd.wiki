@@ -19,7 +19,7 @@ Feel free to add to this list.
  * Erlang
    - [erlang-beanstalk](http://github.com/tim/erlang-beanstalk)
    - [ebeanstalkd](https://github.com/silviucpp/ebeanstalkd)
-   - [beanstalkd-consumer](https://github.com/silviucpp/beanstalkd-consumer)
+   - [beanstalkd-consumer](https://github.com/silviucpp/beanstalkd-consumer) - Erlang consumer framework
  * Go
    - [beanstalk](http://github.com/kr/beanstalk)
    - [gobeanstalk](http://github.com/iwanbk/gobeanstalk)
