@@ -17,6 +17,7 @@
 * [phpBeanstalkdAdmin](http://mnapoli.github.com/phpBeanstalkdAdmin/) monitoring and administration interface
 * [beanstalkd_view](https://github.com/denniskuczynski/beanstalkd_view) Sinatra app to manage beanstalkd Queues
 * [ZfBeanstalkdUI](https://github.com/nickurt/beanstalkd-ui) Beanstalkd (Admin) UI for Zend Framework 2
+* [aurora](https://github.com/Luxurioust/aurora) Cross-platform Beanstalk queue server console.
 
 ## CLI
 * [beanstalkd-cli](https://github.com/schickling/beanstalkd-cli) Beanstalkd CLI tool
