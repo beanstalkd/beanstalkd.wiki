@@ -72,7 +72,7 @@ Feel free to add to this list.
    - [pybeanstalk](https://github.com/beanstalkd/pybeanstalk/)
    - [beanstalkc](http://github.com/earl/beanstalkc/)
    - [beanstalkt](https://bitbucket.org/nephics/beanstalkt) - An async beanstalkd client for Tornado
-   - [greenstalk](https://github.com/mayhewj/greenstalk) - Python 3.5+, YAML commands not implemented
+   - [greenstalk](https://github.com/mayhewj/greenstalk) - Python 3.5+
  * Rails
    - [async-observer](https://github.com/causes/async_observer)
  * Ruby
