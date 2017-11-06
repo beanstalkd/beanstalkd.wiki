@@ -8,8 +8,8 @@
  * [Jimdo/puppet-beanstalkd](https://github.com/Jimdo/puppet-beanstalkd)
 
 ## Graphing
-* [beanstalk_munin] (https://github.com/urbanairship/beanstalk-munin) 6 graphs for Munin 
-* [beanstalk-munin-php] (https://github.com/FGM/beanstalk-munin-php) PHP port of [beanstalk_munin] (https://github.com/urbanairship/beanstalk-munin).
+* [beanstalk_munin](https://github.com/urbanairship/beanstalk-munin) 6 graphs for Munin 
+* [beanstalk-munin-php](https://github.com/FGM/beanstalk-munin-php) PHP port of [beanstalk_munin](https://github.com/urbanairship/beanstalk-munin).
 
 ## Administation Interfaces
 * [beanstalk_console](https://github.com/ptrofimov/beanstalk_console) PHP Admin for Beanstalk queue server
