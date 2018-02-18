@@ -47,9 +47,10 @@ Feel free to add to this list.
    - [fivebeans](https://github.com/ceejbot/fivebeans)
    - [nodestalker](http://github.com/pascalopitz/nodestalker)
    - [node-beanstalkc](https://github.com/jayyvis/node-beanstalkc)
-   - [node-beanstalk-client](https://github.com/benlund/node-beanstalk-client)
+   - [benlund/node-beanstalk-client](https://github.com/benlund/node-beanstalk-client)
    - [node-beanstalkd](https://github.com/robinjoseph08/node-beanstalkd)
-   - [node-beanstalkd-worker](https://github.com/burstable/node-beanstalkd-worker)
+   - [burstable/node-beanstalkd-client](https://github.com/burstable/node-beanstalkd-client)
+   - [burstable/node-beanstalkd-worker](https://github.com/burstable/node-beanstalkd-worker)
  * OCaml
    - [beanstalk-client-ocaml](http://github.com/dustin/beanstalk-client-ocaml)
    - [obeanstalk](https://github.com/rgrinberg/obeanstalk) - Async based. More idiomatic & complete.
