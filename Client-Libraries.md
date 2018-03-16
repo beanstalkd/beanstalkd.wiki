@@ -61,6 +61,7 @@ Feel free to add to this list.
  * PHP
    - [amphp/beanstalk](https://github.com/amphp/beanstalk) Async beanstalk client based on Amp
    - [php-beanstalk](https://github.com/nil-zhang/php-beanstalk/) c extension, multi-server support, high performance, using libbeanstalkclient
+   - [BeansClient](https://github.com/xobotyi/beansclient) - PHP7.1+, 100% tests coverage
    - [Pheanstalk](https://github.com/pda/pheanstalk) - comprehensive, rigorously unit tested, PHP 5.3+
    - [beanstalk](http://sourceforge.net/projects/beanstalk/)
    - [beanstalk](https://github.com/davidpersson/beanstalk) - minimalistic
