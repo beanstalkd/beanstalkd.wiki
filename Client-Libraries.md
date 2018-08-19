@@ -21,7 +21,7 @@ Feel free to add to this list.
    - [ebeanstalkd](https://github.com/silviucpp/ebeanstalkd)
    - [beanstalkd-consumer](https://github.com/silviucpp/beanstalkd-consumer) - Erlang consumer framework
  * Go
-   - [beanstalk](http://github.com/kr/beanstalk)
+   - [go-beanstalk](https://github.com/beanstalkd/go-beanstalk)
    - [gobeanstalk](http://github.com/iwanbk/gobeanstalk)
    - [gostalk](https://github.com/manveru/gostalk)
    - [lentil](https://github.com/nutrun/lentil)
