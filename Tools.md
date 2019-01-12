@@ -12,12 +12,12 @@
 * [beanstalk-munin-php](https://github.com/FGM/beanstalk-munin-php) PHP port of [beanstalk_munin](https://github.com/urbanairship/beanstalk-munin).
 
 ## Administation Interfaces
+* [aurora](https://github.com/xuri/aurora) Cross-platform web-based beanstalkd queue server admin console
 * [beanstalk_console](https://github.com/ptrofimov/beanstalk_console) PHP Admin for Beanstalk queue server
 * [django-Jack](https://github.com/andreisavu/django-jack) Beanstalkd web administration interface
 * [phpBeanstalkdAdmin](http://mnapoli.github.com/phpBeanstalkdAdmin/) monitoring and administration interface
 * [beanstalkd_view](https://github.com/denniskuczynski/beanstalkd_view) Sinatra app to manage beanstalkd Queues
 * [ZfBeanstalkdUI](https://github.com/nickurt/beanstalkd-ui) Beanstalkd (Admin) UI for Zend Framework 2
-* [aurora](https://github.com/xuri/aurora) Cross-platform Beanstalk queue server console.
 
 ## CLI
 * [beanstalkd-cli](https://github.com/EdwinHoksberg/beanstalkd-cli) Beanstalkd CLI tool
