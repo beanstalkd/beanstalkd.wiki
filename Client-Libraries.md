@@ -53,6 +53,7 @@ Feel free to add to this list.
    - [node-beanstalkd](https://github.com/robinjoseph08/node-beanstalkd)
    - [burstable/node-beanstalkd-client](https://github.com/burstable/node-beanstalkd-client)
    - [burstable/node-beanstalkd-worker](https://github.com/burstable/node-beanstalkd-worker)
+   - [jackd](https://github.com/getjackd/jackd)
  * OCaml
    - [beanstalk-client-ocaml](http://github.com/dustin/beanstalk-client-ocaml)
    - [obeanstalk](https://github.com/rgrinberg/obeanstalk) - Async based. More idiomatic & complete.
