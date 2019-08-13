@@ -2,7 +2,7 @@ Welcome to the beanstalkd wiki!
 
 [[FAQ]]
 
-"Download":http://kr.github.com/beanstalkd/download.html
+"Download":https://github.com/beanstalkd/beanstalkd/releases
 
 [[Client Libraries]]
 
