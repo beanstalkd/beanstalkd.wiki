@@ -2,8 +2,6 @@ Welcome to the beanstalkd wiki!
 
 [[FAQ]]
 
-[[Roadmap]]
-
 "Download":http://kr.github.com/beanstalkd/download.html
 
 [[Client Libraries]]
