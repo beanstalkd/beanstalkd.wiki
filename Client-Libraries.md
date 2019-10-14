@@ -75,10 +75,11 @@ Feel free to add to this list.
    - [Beanspeak](https://github.com/phalcongelist/beanspeak) - Client for Beanstalk delivered as a C-extension for PHP
    - [Beanstalkd-lib](https://github.com/zlikavac32/beanstalkd-lib) - A different beanstalkd library
  * Python:
-   - [pybeanstalk](https://github.com/beanstalkd/pybeanstalk/)
-   - [beanstalkc](http://github.com/earl/beanstalkc/)
-   - [beanstalkt](https://bitbucket.org/nephics/beanstalkt) - An async beanstalkd client for Tornado
-   - [greenstalk](https://github.com/mayhewj/greenstalk) - Python 3.5+
+   - [pybeanstalk](https://github.com/beanstalkd/pybeanstalk/) - single-threaded, select- & twisted cients
+   - [beanstalkc](http://github.com/earl/beanstalkc/) - eventlet & gevent clients
+   - [beanstalkt](https://bitbucket.org/nephics/beanstalkt) - an async beanstalkd client for Tornado
+   - [greenstalk](https://github.com/mayhewj/greenstalk) - Python 3.5+ client
+
  * Rails
    - [async-observer](https://github.com/causes/async_observer)
  * Ruby
