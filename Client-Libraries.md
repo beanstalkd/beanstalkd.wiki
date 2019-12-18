@@ -94,6 +94,7 @@ Feel free to add to this list.
    - [em-jack](https://github.com/igrigorik/em-jack)
  * Rust
    - [beanstalkd](https://github.com/schickling/rust-beanstalkd)
+   - [beanstalkc-rust](https://github.com/iFaceless/beanstalkc-rust)
  * Scheme
    - [beanscheme](http://github.com/ocorcoll/beanscheme)
  * Scheme (Chicken)
