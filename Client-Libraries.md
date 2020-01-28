@@ -77,7 +77,7 @@ Feel free to add to this list.
  * Python:
    - [pybeanstalk](https://github.com/beanstalkd/pybeanstalk/) - single-threaded, select- & twisted cients
    - [beanstalkc](http://github.com/earl/beanstalkc/) - eventlet & gevent clients
-   - [beanstalkt](https://bitbucket.org/nephics/beanstalkt) - an async beanstalkd client for Tornado
+   - [beanstalkt](https://github.com/nephics/beanstalkt) - an async beanstalkd client for Tornado
    - [greenstalk](https://github.com/mayhewj/greenstalk) - Python 3.5+ client
 
  * Rails
