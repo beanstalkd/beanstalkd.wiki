@@ -32,3 +32,4 @@
 
 ## Server
 * [beanstalknoded](https://github.com/daarond/beanstalkd-node) Beanstalkd server implemented in node.js
+* [coolbeans](https://github.com/1xyz/coolbeans) Replicated Beanstalkd server implemented in Go.
