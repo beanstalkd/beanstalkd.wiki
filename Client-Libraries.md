@@ -12,6 +12,10 @@ Feel free to add to this list.
  * Clojure
    - [beanstalk](https://github.com/drsnyder/beanstalk)
    - [beanstalk-clj](https://github.com/soasme/beanstalk-clj)
+ * Crystal
+   - [beanstalk-cr](https://github.com/free-beer/beanstalk-cr)
+ * D
+   - [beanstalkd](https://github.com/free-beer/beanstalkd)
  * Django
    - [django-beanstalkd](http://github.com/jonasvp/django-beanstalkd/)
  * Common Lisp
