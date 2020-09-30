@@ -83,6 +83,7 @@ Feel free to add to this list.
    - [beanstalkc](http://github.com/earl/beanstalkc/) - eventlet & gevent clients
    - [beanstalkt](https://github.com/nephics/beanstalkt) - an async beanstalkd client for Tornado
    - [greenstalk](https://github.com/mayhewj/greenstalk) - Python 3.5+ client
+   - [aiostalk](https://github.com/koodaamo/aiostalk) - an async client based on greenstalk
 
  * Rails
    - [async-observer](https://github.com/causes/async_observer)
