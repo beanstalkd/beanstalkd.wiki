@@ -13,6 +13,7 @@
 
 ## Administation Interfaces
 * [aurora](https://github.com/xuri/aurora) Cross-platform web-based beanstalkd queue server admin console
+* [laravel-beanstalkd-admin-ui](https://github.com/Dionera/laravel-beanstalkd-admin-ui) Laravel / PHP admin for Beanstalk
 * [beanstalk_console](https://github.com/ptrofimov/beanstalk_console) PHP Admin for Beanstalk queue server
 * [django-Jack](https://github.com/andreisavu/django-jack) Beanstalkd web administration interface
 * [phpBeanstalkdAdmin](http://mnapoli.github.com/phpBeanstalkdAdmin/) monitoring and administration interface
