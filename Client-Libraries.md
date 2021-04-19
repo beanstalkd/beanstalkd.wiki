@@ -50,6 +50,7 @@ Feel free to add to this list.
  * Nim
    - [beanstalkd.nim](https://github.com/tormaroe/beanstalkd.nim)
  * Node.js
+   - [node-beanstalk](https://github.com/xobotyi/node-beanstalk)
    - [fivebeans](https://github.com/ceejbot/fivebeans)
    - [nodestalker](http://github.com/pascalopitz/nodestalker)
    - [node-beanstalkc](https://github.com/jayyvis/node-beanstalkc)
