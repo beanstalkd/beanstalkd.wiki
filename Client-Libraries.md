@@ -89,13 +89,8 @@ Feel free to add to this list.
  * Rails
    - [async-observer](https://github.com/causes/async_observer)
  * Ruby
-   - [beaneater](http://beanstalkd.github.com/beaneater) - new ruby beanstalkd client
-   - [beanstalk-client-ruby](http://beanstalk.rubyforge.org/) — to install,
-   type `gem install beanstalk-client` (deprecated)
-   - [stalker](http://github.com/han/stalker) - ruby beanstalkd
-   simple library
-   - [cod](https://github.com/kschiess/cod) - IPC made simple, also features a beanstalk channel implementation
-   - [backburner](https://github.com/nesquena/backburner) - Resque-like library for beanstalkd
+   - [beaneater](https://github.com/beanstalkd/beaneater/) - new ruby beanstalkd client
+   - [backburner](https://github.com/nesquena/backburner) - Simple and reliable beanstalkd job queue for ruby
  * Ruby EventMachine
    - [em-jack](https://github.com/igrigorik/em-jack)
  * Rust
