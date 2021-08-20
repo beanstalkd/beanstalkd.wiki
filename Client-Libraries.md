@@ -89,7 +89,7 @@ Feel free to add to this list.
  * Rails
    - [async-observer](https://github.com/causes/async_observer)
  * Ruby
-   - [beaneater](https://github.com/beanstalkd/beaneater/) - new ruby beanstalkd client
+   - [beaneater](https://github.com/beanstalkd/beaneater/) - The best way to interact with beanstalkd from within Ruby
    - [backburner](https://github.com/nesquena/backburner) - Simple and reliable beanstalkd job queue for ruby
  * Ruby EventMachine
    - [em-jack](https://github.com/igrigorik/em-jack)
