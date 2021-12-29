@@ -29,8 +29,10 @@ Feel free to add to this list.
    - [gobeanstalk](http://github.com/iwanbk/gobeanstalk)
    - [gostalk](https://github.com/manveru/gostalk)
    - [lentil](https://github.com/nutrun/lentil)
+   - [go-jackd](https://github.com/getjackd/go-jackd)
    - [cmdstalk](https://github.com/99designs/cmdstalk) - beanstalkd broker; run jobs as unix commands
    - [workers](https://github.com/mikegleasonjr/workers) - process jobs in the same fashion as net/http handlers
+
  * Haskell
    - [hbeanstalk](http://github.com/scsibug/hbeanstalk)
  * Io
