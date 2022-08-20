@@ -17,7 +17,7 @@ Feel free to add to this list.
  * D
    - [beanstalkd](https://github.com/free-beer/beanstalkd)
  * Django
-   - [django-beanstalkd](http://github.com/jonasvp/django-beanstalkd/)
+   - [django-beanstalkd](https://github.com/beanstalkdclub/django-beanstalkd)
  * Common Lisp
    - [cl-beanstalk](http://github.com/antifuchs/cl-beanstalk)
  * Erlang
