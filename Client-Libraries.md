@@ -32,6 +32,7 @@ Feel free to add to this list.
    - [go-jackd](https://github.com/getjackd/go-jackd)
    - [cmdstalk](https://github.com/99designs/cmdstalk) - beanstalkd broker; run jobs as unix commands
    - [workers](https://github.com/mikegleasonjr/workers) - process jobs in the same fashion as net/http handlers
+   - [go-beanstalk](https://github.com/IvanLutokhin/go-beanstalk)
 
  * Haskell
    - [hbeanstalk](http://github.com/scsibug/hbeanstalk)
