@@ -85,6 +85,7 @@ Feel free to add to this list.
  * Python:
    - [greenstalk](https://github.com/mayhewj/greenstalk) - Python 3.5+ client
    - [aiostalk](https://github.com/koodaamo/aiostalk) - an async client based on greenstalk
+   - [pystalk](https://github.com/easypost/pystalk) - Python 3.6+ client
    - [beanstalkt](https://github.com/nephics/beanstalkt) - an async beanstalkd client for Tornado (Inactive - Python 3.3 and 2.7)
    - [pybeanstalk](https://github.com/beanstalkd/pybeanstalk/) - single-threaded, select- & twisted cients (Obsolete - Python 2.7 only)
    - [beanstalkc](http://github.com/earl/beanstalkc/) - eventlet & gevent clients (Obsolete - Python 2.7 only)
