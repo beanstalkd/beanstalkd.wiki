@@ -44,7 +44,7 @@ Feel free to add to this list.
    - [JavaBeanstalkClient](https://github.com/jpeffer/JavaBeanstalkClient)
    - [JavaBeanstalkClient](https://github.com/lkesteloot/JavaBeanstalkClient) (fork)
    - [TrendrrBeanstalk](https://github.com/dustismo/TrendrrBeanstalk)
-   - [Beanstalkc](https://github.com/dinstone/com.dinstone.beanstalkc)
+   - [Beanstalkc](https://github.com/dinstone/beanstalkc)
  * JavaScript
    - [beanstalkd](https://www.npmjs.com/package/beanstalkd)
  * Lua
